@@ -4,8 +4,8 @@ return {
   ft = { 'org' },
   config = function()
     require('orgmode').setup({
-      org_agenda_files = '~/orgfiles/**/*',
-      org_default_notes_file = '~/orgfiles/log.org',
+      org_agenda_files = '~/orgfiles/*',
+      org_default_notes_file = '~/orgfiles/inbox.org',
     })
     -- Experimental LSP support
     vim.lsp.enable('org')
