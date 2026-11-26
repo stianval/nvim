@@ -1,4 +1,3 @@
-vim.cmd.filetype('plugin indent on')
 local o = vim.o
 o.tabstop = 8
 o.shiftwidth = 4
@@ -105,7 +104,7 @@ end)
 
 vim.api.nvim_create_user_command('RC', 'edit $MYVIMRC', {})
 vim.api.nvim_create_user_command('SSH', 'edit ~/.ssh/config', {})
-vim.api.nvim_create_user_command('Plugins', 'edit ~/.config/nvim/lua/config/lazy-setup.lua', {})
+vim.api.nvim_create_user_command('Plugins', 'edit ~/.config/nvim/lua/plugins', {})
 vim.api.nvim_create_user_command('Inbox', 'edit ~/orgfiles/inbox.org', {})
 vim.api.nvim_create_user_command('Wez', 'edit ~/.wezterm.lua', {})
 
